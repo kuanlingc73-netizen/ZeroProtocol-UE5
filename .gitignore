@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/TestLog.txt
+!/NeonRelay.uproject
+!/Config/
+!/Config/DefaultEngine.ini
+!/Content/
+!/Content/*.umap
+!/Content/*.uasset
+/Saved/
+/Intermediate/
+/Binaries/
+/DerivedDataCache/
