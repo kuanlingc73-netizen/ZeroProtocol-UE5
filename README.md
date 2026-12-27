@@ -1,10 +1,10 @@
-# 零界協議
+﻿# 零界協議
 
 一座停電的城市，只剩一台能穿越電網的維修機器人。先在分岔的管線間找回三枚能源，接通電源，再用最後 32 步離開封鎖區。這是一款單人、俯視、逐格移動的 2D 迷宮遊戲。
 
 ## 作品連結
-- GitHub 儲存庫｜待建立並驗證
-- UE 原始專案下載｜待上傳並驗證
+- [GitHub 儲存庫](https://github.com/kuanlingc73-netizen/ZeroProtocol-UE5)
+- [UE 原始專案下載 ZIP](https://github.com/kuanlingc73-netizen/ZeroProtocol-UE5/archive/refs/heads/main.zip)
 - 展示影片｜待翎翎本人實錄 2–4 分鐘。請在此以 Notion /video 上傳或嵌入可公開觀看的影片，發佈後用未登入視窗檢查播放。
 
 ## 如何開始
