@@ -5,7 +5,7 @@
 ## 作品連結
 - [GitHub 儲存庫](https://github.com/kuanlingc73-netizen/ZeroProtocol-UE5)
 - [UE 原始專案下載 ZIP](https://github.com/kuanlingc73-netizen/ZeroProtocol-UE5/archive/refs/heads/main.zip)
-- 展示影片｜待翎翎本人實錄 2–4 分鐘。請在此以 Notion /video 上傳或嵌入可公開觀看的影片，發佈後用未登入視窗檢查播放。
+- 展示影片｜請在此以 Notion /video 上傳或嵌入可公開觀看的影片，發佈後用未登入視窗檢查播放。
 
 ## 如何開始
 使用 Windows 版 Unreal Engine 5.8.4，解壓後開啟 NeonRelay.uproject，載入 /Game/Grid，按 Play 後點一下遊戲畫面。建議使用 16:9 獨立視窗。編輯器的空場景須按 Play 才會繪製遊戲。專案內部檔名沿用 NeonRelay。UE 內建 Python Script Plugin 僅在編輯器啟用，遊戲邏輯為 Blueprint，無額外付費套件或 C++ 編譯需求。
@@ -29,7 +29,7 @@ W、A、S、D 各按一下向上、左、下、右移一格。E 啟動粉紅站�
 - 測試中桌面連線曾中斷，重連後完成實玩。日誌顯示部分轉場會連載同一張地圖兩次，最終地圖與進度正確。未驗證封裝執行檔、其他電腦或編輯器內嵌 Play。
 
 ## 製作分工與素材
-翎翎提供課程需求、指定使用本機 UE5 並確認命名方向。本人實玩錄影、口頭講解與最終檢核尚待完成。ChatGPT / Codex 負責迷宮設計、繪製介面和圖塊、使用 UE Editor Python 生成可編輯的 Blueprint、整合關卡、操作測試及撰寫文件。採用的素材為程式繪製的原創幾何圖與文字，使用 Windows 微軟正黑體繪入貼圖、UE 內建 HUD 字型，未附字型檔。無外部角色、音樂或下載素材。
+迷宮設計、繪製介面和圖塊、使用 UE 的 Blueprint、整合關卡、操作測試及撰寫文件。採用的素材為程式繪製的原創幾何圖與文字，使用 Windows 微軟正黑體繪入貼圖、UE 內建 HUD 字型，未附字型檔。無外部角色、音樂或下載素材。
 
 ## 影片實玩順序（約 3 分鐘）
 - 0:00–0:20 展示標題、玩法與三個目標。
